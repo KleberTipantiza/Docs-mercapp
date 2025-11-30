@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MercApp - Micrositio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>MercApp</h1>
+    <p>Micrositio de documentación y despliegue</p>
+  </header>
+
+  <main>
+    <!-- Sección de arquitectura -->
+    <section>
+      <h2>Arquitectura de despliegue</h2>
+      <p>
+        El proyecto MercApp está desplegado con la siguiente arquitectura:
+      </p>
+      <ul>
+        <li><strong>Base de datos:</strong> MongoDB Atlas</li>
+        <li><strong>Backend:</strong> Railway</li>
+        <li><strong>Frontend:</strong> Netlify</li>
+        <li><strong>Micrositio:</strong> GitHub Pages</li>
+      </ul>
+    </section>
+
+    <!-- Sección de enlaces -->
+    <section>
+      <h2>Enlaces públicos</h2>
+      <ul>
+        <li>
+          <a href="https://tranquil-kheer-2805b9.netlify.app" target="_blank">
+            Frontend (Netlify)
+          </a>
+        </li>
+        <li>
+          <a href="https://mercapp-api-production.up.railway.app/api/categories" target="_blank">
+          <a href="https://mercapp-api-production.up.railway.app/api/products" target="_blank"></a>
+            Backend API (Railway) API Productos y Categorías
+          </a>
+        </li>
+        <li>
+          <a href="https://klebertipantiza.github.io/MercApp-docs/" target="_blank">
+            Micrositio (GitHub Pages)
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Sección de endpoints -->
+    <section>
+      <h2>Documentación de Endpoints</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Método</th>
+            <th>Ruta</th>
+            <th>Descripción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>GET</td>
+            <td>/api/products</td>
+            <td>Obtiene todos los productos</td>
+          </tr>
+          <tr>
+            <td>POST</td>
+            <td>/api/products</td>
+            <td>Crea un nuevo producto</td>
+          </tr>
+          <tr>
+            <td>GET</td>
+            <td>/api/products/:id</td>
+            <td>Obtiene un producto por ID</td>
+          </tr>
+          <tr>
+            <td>PUT</td>
+            <td>/api/products/:id</td>
+            <td>Actualiza un producto existente</td>
+          </tr>
+          <tr>
+            <td>DELETE</td>
+            <td>/api/products/:id</td>
+            <td>Elimina un producto</td>
+          </tr>
+          <tr>
+            <td>GET</td>
+            <td>/api/categories</td>
+            <td>Obtiene todas las categorías</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MercApp - Universidad Politécnica Salesiana</p>
+  </footer>
+</body>
+</html>
