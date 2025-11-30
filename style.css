@@ -107,3 +107,43 @@ footer {
   margin-top: 2rem;
   font-size: 0.9rem;
 }
+
+/* Lista de enlaces*/
+.link-list {
+  list-style: none;
+  padding: 0;
+}
+
+.link-list li {
+  background: #f5f9ff;
+  border: 1px solid #d0e3ff;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.link-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.link-list a {
+  display: block;
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+  text-decoration: none;
+}
+
+.link-list a:hover {
+  color: var(--secondary-color);
+  text-decoration: underline;
+}
+
+.link-desc {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
